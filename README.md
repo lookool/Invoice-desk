@@ -2,6 +2,10 @@
 
 A small, server-rendered invoicing workspace built with Laravel and SQLite. Manage billing contacts, catalog items, draft invoices, and payment status in a single local workspace.
 
+## Preview
+
+![Invoice Desk Dashboard](docs/dashboard.png)
+
 ## Features
 
 - Customer and product/service management

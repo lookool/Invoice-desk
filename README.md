@@ -1,5 +1,5 @@
 # Invoice Desk
-
+[![CI](https://github.com/lookool/Invoice-desk/actions/workflows/ci.yml/badge.svg)](https://github.com/lookool/Invoice-desk/actions/workflows/ci.yml)
 A small, server-rendered invoicing workspace built with Laravel and SQLite. Manage billing contacts, catalog items, draft invoices, and payment status in a single local workspace.
 
 ## Preview

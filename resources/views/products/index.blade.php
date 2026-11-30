@@ -1,0 +1,6 @@
+@extends('layout')
+@section('title', 'Catalog')
+@section('content')
+<div class="heading"><div><h1>Product & service catalog</h1><p>Save frequently billed items.</p></div></div>
+<div class="split"><section class="panel"><h2>Add catalog item</h2><form method="post" action="{{ route('products.store') }}">@csrf<label>Name<input name="name" required maxlength="150"></label><label>Unit price (USD)<input name="price" type="number" min="0" max="9999999.99" step="0.01" required></label><button class="primary">Add item</button></form></section><section class="panel"><h2>Catalog items</h2>@forelse($products as $product)<details><summary>{{ $product->name }} <small>${{ number_format($product->price_cents / 100, 2) }}</small></summary><form method="post" action="{{ route('products.update', $product) }}">@csrf @method('PUT')<label>Name<input name="name" value="{{ $product->name }}" required></label><label>Unit price<input name="price" type="number" min="0" step="0.01" value="{{ number_format($product->price_cents / 100, 2, '.', '') }}" required></label><button>Save changes</button></form><form method="post" action="{{ route('products.destroy', $product) }}">@csrf @method('DELETE')<button class="danger">Remove item</button></form></details>@empty<p>No catalog items yet.</p>@endforelse</section></div>
+@endsection

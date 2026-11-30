@@ -9,7 +9,7 @@ A small, server-rendered invoicing workspace built with Laravel and SQLite. Mana
 ## Features
 
 - Customer and product/service management
-- Multi-line invoices with editable drafts
+- Multi-line invoices
 - Integer-cent monetary calculations, percentage discounts and tax
 - Draft → sent → paid workflow, with voiding
 - Dashboard, invoice search, status filters and pagination
@@ -18,7 +18,7 @@ A small, server-rendered invoicing workspace built with Laravel and SQLite. Mana
 
 ## Setup
 
-Requires PHP 8.2+, Composer 2, and Laravel's PHP extensions including PDO SQLite, mbstring and XML. From PowerShell in the repository root:
+Requires PHP 8.5, Composer 2, and Laravel's PHP extensions including PDO SQLite, mbstring and XML. From PowerShell in the repository root:
 
 ```powershell
 composer install
